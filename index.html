@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LaFamilia — Gizlilik Politikası / Privacy Policy</title>
+<meta name="robots" content="index, follow" />
+<style>
+  :root { --bg:#121216; --card:#1b1b22; --line:#2a2a34; --gold:#C9A84C; --txt:#e8e6df; --mut:#a7a39a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap { max-width:820px; margin:0 auto; padding:28px 20px 80px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:8px; }
+  h1 { font-size:1.5rem; margin:0; color:var(--gold); letter-spacing:.3px; }
+  h2 { font-size:1.15rem; color:var(--gold); margin:28px 0 8px; }
+  h3 { font-size:1rem; margin:18px 0 6px; }
+  p, li { color:var(--txt); }
+  .mut { color:var(--mut); font-size:.92rem; }
+  a { color:var(--gold); }
+  .toggle button { background:var(--card); color:var(--txt); border:1px solid var(--line); padding:7px 14px; border-radius:8px; cursor:pointer; font-weight:600; }
+  .toggle button.active { background:var(--gold); color:#1b1b22; border-color:var(--gold); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:14px 0; }
+  table { width:100%; border-collapse:collapse; margin:10px 0; font-size:.93rem; }
+  th, td { text-align:left; border:1px solid var(--line); padding:8px 10px; vertical-align:top; }
+  th { color:var(--gold); background:#16161c; }
+  code { background:#16161c; padding:1px 6px; border-radius:5px; color:#cdd2d8; }
+  .lang { display:none; }
+  .lang.show { display:block; }
+  ul { padding-left:20px; }
+  [dir="rtl"] th, [dir="rtl"] td { text-align:right; }
+  [dir="rtl"] ul { padding-left:0; padding-right:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>LaFamilia</h1>
+    <div class="toggle">
+      <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+      <button id="btn-nl" onclick="setLang('nl')">Nederlands</button>
+      <button id="btn-ar" onclick="setLang('ar')">العربية</button>
+      <button id="btn-es" onclick="setLang('es')">Español</button>
+      <button id="btn-de" onclick="setLang('de')">Deutsch</button>
+      <button id="btn-it" onclick="setLang('it')">Italiano</button>
+      <button id="btn-fr" onclick="setLang('fr')">Français</button>
+      <button id="btn-ru" onclick="setLang('ru')">Русский</button>
+    </div>
+  </header>
+
+  <!-- ════════════════ TÜRKÇE ════════════════ -->
+  <section id="tr" class="lang show">
+    <h2>Gizlilik Politikası</h2>
+    <p class="mut">Yürürlük tarihi: <strong>17.06.2026</strong> · Son güncelleme: <strong>17.06.2026</strong></p>
+    <p>Bu gizlilik politikası, <strong>LaFamilia</strong> mobil oyununun ("Uygulama") kişisel verilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklar. Veri sorumlusu: <strong>Meriç Altınors</strong>, iletişim: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>Uygulama <strong>reklam göstermez, üçüncü taraf analitik/izleme (tracking) SDK'sı kullanmaz</strong> ve verilerinizi reklam/izleme amacıyla satmaz veya paylaşmaz.</p>
+
+    <h2>1. Topladığımız Veriler</h2>
+    <table>
+      <tr><th>Veri</th><th>Amaç</th><th>Yasal dayanak (KVKK/GDPR)</th></tr>
+      <tr><td>E‑posta adresi ve şifre (şifre <strong>bcrypt ile hash'lenir</strong>, düz metin saklanmaz)</td><td>Hesap oluşturma, giriş, hesap kurtarma, aile/sosyal özelliklerin kilidini açma</td><td>Sözleşmenin ifası</td></tr>
+      <tr><td>Takma ad (nick) ve oyun ilerlemesi (para, rütbe, eşya, aile, istatistikler vb.)</td><td>Oyunu çalıştırmak, ilerlemenizi kaydetmek, sıralamalar</td><td>Sözleşmenin ifası</td></tr>
+      <tr><td>Cihaz tanımlayıcısı (uygulama tarafından üretilen anonim kimlik)</td><td>Cihaz bazlı anonim giriş, hesabınızı cihaza bağlama</td><td>Sözleşmenin ifası</td></tr>
+      <tr><td>IP adresi ve temel teknik bağlantı bilgisi</td><td>Güvenlik, kötüye kullanım/bot önleme, hız sınırlama (rate limiting), hile tespiti</td><td>Meşru menfaat</td></tr>
+      <tr><td>Satın alma kayıtları (hangi paket, zaman, doğrulama durumu)</td><td>Uygulama içi satın almaları doğrulamak ve hesabınıza tanımlamak</td><td>Sözleşmenin ifası</td></tr>
+      <tr><td>(Etkinleştirilirse) çökme ve hata tanılama kayıtları</td><td>Uygulama kararlılığını ve hataları gidermek</td><td>Meşru menfaat</td></tr>
+    </table>
+    <p class="mut"><strong>Ödeme/kart bilgileriniz bize ulaşmaz.</strong> Uygulama içi satın almalar Apple App Store / Google Play üzerinden işlenir; biz yalnızca satın almanın gerçekleştiğine dair doğrulama kaydını alırız.</p>
+
+    <h2>2. Toplamadığımız Veriler</h2>
+    <ul>
+      <li>Konum (GPS), rehber/kişiler, fotoğraf veya kamera/mikrofon erişimi <strong>toplanmaz</strong>.</li>
+      <li>Reklam kimliği (IDFA/AAID) <strong>toplanmaz</strong>; cihazlar arası veya uygulamalar arası <strong>izleme (tracking) yapılmaz</strong>.</li>
+      <li>Üçüncü taraf reklam ağı veya pazarlama analitiği <strong>kullanılmaz</strong>.</li>
+    </ul>
+
+    <h2>3. Verilerin Paylaşımı</h2>
+    <p>Verileri yalnızca hizmetin çalışması için gerekli altyapı sağlayıcılarıyla, işleyen sıfatıyla paylaşırız:</p>
+    <ul>
+      <li><strong>Sunucu/veritabanı barındırma</strong> (oyun sunucusu ve veritabanı).</li>
+      <li><strong>İçerik/güvenlik ağı</strong> (DDoS koruması, içerik dağıtımı).</li>
+      <li><strong>Apple / Google</strong> — uygulama içi satın alma işleme ve doğrulama.</li>
+    </ul>
+    <p>Bu sağlayıcılar verileri yalnızca bizim adımıza ve talimatımızla işler. Verileri reklam/izleme amacıyla <strong>satmayız ve paylaşmayız</strong>. Yasal yükümlülük halinde yetkili mercilerle paylaşım yapılabilir.</p>
+
+    <h2>4. Uluslararası Aktarım</h2>
+    <p>Sunucularımız <strong>Avrupa Birliği (EU)</strong> bölgesinde barındırılır. Türkiye veya AB/UK dışına aktarım söz konusu olduğunda uygun güvenceler (ör. standart sözleşme maddeleri) uygulanır.</p>
+
+    <h2>5. Saklama Süresi</h2>
+    <p>Hesap ve oyun verileriniz, hesabınız aktif olduğu sürece saklanır. Hesabınızı sildiğinizde, yasal saklama yükümlülükleri (ör. satın alma/fatura kayıtları) saklı kalmak kaydıyla kişisel verileriniz makul bir süre içinde silinir veya anonimleştirilir.</p>
+
+    <h2>6. Haklarınız</h2>
+    <p>KVKK (Türkiye) ve GDPR (AB/UK) kapsamında: verilerinize <strong>erişme, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme</strong> haklarına sahipsiniz. Talepleriniz ve <strong>hesap silme</strong> için <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> adresine yazabilirsiniz; talebinizi yasal süreler içinde sonuçlandırırız.</p>
+
+    <h2>7. Çocukların Gizliliği</h2>
+    <p>Uygulama <strong>18+</strong> yaş için tasarlanmıştır ve bu yaşın altındaki kişilere yönelik değildir. Bu yaşın altındaki bir kullanıcıdan bilerek veri toplamayız; böyle bir durumun farkına varırsak veriyi sileriz.</p>
+
+    <h2>8. Güvenlik</h2>
+    <p>Tüm iletişim <strong>HTTPS</strong> ile şifrelenir; şifreler <strong>bcrypt</strong> ile saklanır; oturumlar kısa ömürlü <strong>JWT</strong> + yenileme jetonu ile yönetilir. Buna rağmen hiçbir sistem %100 güvenli değildir.</p>
+
+    <h2>9. Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikleri uygulama içinde veya bu sayfada duyururuz; yürürlük tarihi yukarıda güncellenir.</p>
+
+    <h2>10. İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Türkiye</strong>.</p>
+
+    <h2 id="account-delete">11. Hesap Silme</h2>
+    <p>Hesabınızı ve tüm ilişkili verilerinizi silmek için <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> adresine <strong>"Hesap Silme Talebi"</strong> konusuyla e-posta gönderin. E-postanızda kayıtlı e-posta adresinizi belirtin.</p>
+    <p><strong>İşlem adımları:</strong></p>
+    <ol>
+      <li>mericaltinors1983@gmail.com adresine e-posta gönderin.</li>
+      <li>Konu: "Hesap Silme Talebi" — Hesap e-postanızı yazın.</li>
+      <li>Talebiniz 30 gün içinde işleme alınır.</li>
+    </ol>
+    <p><strong>Silinen veriler:</strong> Hesap bilgileri, oyun ilerlemesi, karakter verileri, sohbet geçmişi. <strong>Saklanan veriler:</strong> Satın alma/fatura kayıtları yasal zorunluluk gereği 10 yıl saklanır.</p>
+  </section>
+
+  <!-- ════════════════ ENGLISH ════════════════ -->
+  <section id="en" class="lang">
+    <h2>Privacy Policy</h2>
+    <p class="mut">Effective date: <strong>17.06.2026</strong> · Last updated: <strong>17.06.2026</strong></p>
+    <p>This Privacy Policy explains how the <strong>LaFamilia</strong> mobile game (the "App") collects, uses, and protects your personal data. Data controller: <strong>Meriç Altınors</strong>, contact: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>The App <strong>shows no ads, uses no third‑party analytics or tracking SDKs</strong>, and does not sell or share your data for advertising or tracking.</p>
+
+    <h2>1. Data We Collect</h2>
+    <table>
+      <tr><th>Data</th><th>Purpose</th><th>Legal basis (GDPR)</th></tr>
+      <tr><td>Email address and password (password is <strong>hashed with bcrypt</strong>, never stored in plain text)</td><td>Account creation, login, account recovery, unlocking family/social features</td><td>Performance of a contract</td></tr>
+      <tr><td>Nickname and game progress (money, rank, items, family, statistics, etc.)</td><td>Running the game, saving your progress, leaderboards</td><td>Performance of a contract</td></tr>
+      <tr><td>Device identifier (an anonymous ID generated by the App)</td><td>Device‑based anonymous sign‑in, linking your account to the device</td><td>Performance of a contract</td></tr>
+      <tr><td>IP address and basic technical connection data</td><td>Security, abuse/bot prevention, rate limiting, cheat detection</td><td>Legitimate interest</td></tr>
+      <tr><td>Purchase records (which pack, time, validation status)</td><td>Validating and crediting in‑app purchases to your account</td><td>Performance of a contract</td></tr>
+      <tr><td>(If enabled) crash and error diagnostic logs</td><td>App stability and fixing errors</td><td>Legitimate interest</td></tr>
+    </table>
+    <p class="mut"><strong>Your payment/card details never reach us.</strong> In‑app purchases are processed by Apple App Store / Google Play; we only receive a record confirming that a purchase occurred.</p>
+
+    <h2>2. Data We Do NOT Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect location (GPS), contacts, photos, or camera/microphone access.</li>
+      <li>We do <strong>not</strong> collect advertising identifiers (IDFA/AAID) and do <strong>not track</strong> you across apps or devices.</li>
+      <li>We use <strong>no</strong> third‑party advertising network or marketing analytics.</li>
+    </ul>
+
+    <h2>3. Data Sharing</h2>
+    <p>We share data only with infrastructure providers necessary to operate the service, acting as processors on our behalf:</p>
+    <ul>
+      <li><strong>Server/database hosting</strong> (game server and database).</li>
+      <li><strong>Content/security network</strong> (DDoS protection, content delivery).</li>
+      <li><strong>Apple / Google</strong> — in‑app purchase processing and validation.</li>
+    </ul>
+    <p>These providers process data only for us and under our instructions. We do <strong>not sell or share</strong> data for advertising/tracking. We may disclose data to authorities where legally required.</p>
+
+    <h2>4. International Transfers</h2>
+    <p>Our servers are hosted in the <strong>European Union (EU)</strong> region. Where data is transferred outside the EU/UK, appropriate safeguards (e.g. standard contractual clauses) apply.</p>
+
+    <h2>5. Retention</h2>
+    <p>Your account and game data are kept while your account is active. When you delete your account, your personal data is deleted or anonymized within a reasonable period, subject to legal retention obligations (e.g. purchase/billing records).</p>
+
+    <h2>6. Your Rights</h2>
+    <p>Under GDPR (EU/UK) and applicable laws you have the right to <strong>access, rectify, erase, restrict, and object to</strong> the processing of your data. For requests and <strong>account deletion</strong>, email <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; we will respond within the legally required timeframe.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>The App is intended for users aged <strong>18+</strong> and is not directed to anyone below that age. We do not knowingly collect data from such users; if we become aware of it, we delete the data.</p>
+
+    <h2>8. Security</h2>
+    <p>All communication is encrypted with <strong>HTTPS</strong>; passwords are stored with <strong>bcrypt</strong>; sessions use short‑lived <strong>JWT</strong> + refresh tokens. No system, however, is 100% secure.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this policy from time to time. We will announce significant changes in‑app or on this page; the effective date above will be updated.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Türkiye</strong>.</p>
+
+    <h2>11. Account Deletion</h2>
+    <p>To delete your account and all associated data, send an email to <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> with the subject <strong>"Account Deletion Request"</strong> and include your registered email address.</p>
+    <p><strong>Steps:</strong></p>
+    <ol>
+      <li>Email mericaltinors1983@gmail.com</li>
+      <li>Subject: "Account Deletion Request" — include your account email.</li>
+      <li>Your request will be processed within 30 days.</li>
+    </ol>
+    <p><strong>Data deleted:</strong> Account info, game progress, character data, chat history. <strong>Data retained:</strong> Purchase/billing records are kept for 10 years as required by law.</p>
+  </section>
+
+  <!-- ================ NEDERLANDS ================ -->
+  <section id="nl" class="lang">
+    <h2>Privacybeleid</h2>
+    <p class="mut">Ingangsdatum: <strong>17.06.2026</strong> · Laatst bijgewerkt: <strong>17.06.2026</strong></p>
+    <p>Dit Privacybeleid legt uit hoe de mobiele game <strong>LaFamilia</strong> (de "App") uw persoonsgegevens verzamelt, gebruikt en beschermt. Verwerkingsverantwoordelijke: <strong>Meriç Altınors</strong>, contact: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>De App <strong>toont geen advertenties, gebruikt geen analyse- of trackings-SDK's van derden</strong> en verkoopt of deelt uw gegevens niet voor reclame- of trackingdoeleinden.</p>
+
+    <h2>1. Gegevens die wij verzamelen</h2>
+    <table>
+      <tr><th>Gegevens</th><th>Doel</th><th>Rechtsgrondslag (GDPR)</th></tr>
+      <tr><td>E‑mailadres en wachtwoord (het wachtwoord wordt <strong>gehasht met bcrypt</strong> en nooit als platte tekst opgeslagen)</td><td>Account aanmaken, inloggen, accountherstel, ontgrendelen van familie-/sociale functies</td><td>Uitvoering van een overeenkomst</td></tr>
+      <tr><td>Bijnaam (nick) en spelvoortgang (geld, rang, voorwerpen, familie, statistieken, enz.)</td><td>Het spel draaien, uw voortgang opslaan, ranglijsten</td><td>Uitvoering van een overeenkomst</td></tr>
+      <tr><td>Apparaatidentificatie (een anonieme ID die door de App wordt gegenereerd)</td><td>Anonieme aanmelding op basis van het apparaat, uw account aan het apparaat koppelen</td><td>Uitvoering van een overeenkomst</td></tr>
+      <tr><td>IP‑adres en basisinformatie over de technische verbinding</td><td>Beveiliging, voorkomen van misbruik/bots, rate limiting, detectie van vals spelen</td><td>Gerechtvaardigd belang</td></tr>
+      <tr><td>Aankoopgegevens (welk pakket, tijdstip, validatiestatus)</td><td>In-app-aankopen valideren en aan uw account toeschrijven</td><td>Uitvoering van een overeenkomst</td></tr>
+      <tr><td>(Indien ingeschakeld) diagnostische logbestanden van crashes en fouten</td><td>Stabiliteit van de App en het verhelpen van fouten</td><td>Gerechtvaardigd belang</td></tr>
+    </table>
+    <p class="mut"><strong>Uw betaal-/kaartgegevens bereiken ons nooit.</strong> In-app-aankopen worden verwerkt via de Apple App Store / Google Play; wij ontvangen uitsluitend een registratie die bevestigt dat een aankoop heeft plaatsgevonden.</p>
+
+    <h2>2. Gegevens die wij NIET verzamelen</h2>
+    <ul>
+      <li>Wij verzamelen <strong>geen</strong> locatie (GPS), contacten, foto's of toegang tot camera/microfoon.</li>
+      <li>Wij verzamelen <strong>geen</strong> advertentie-identificatoren (IDFA/AAID) en <strong>volgen</strong> u niet tussen apps of apparaten.</li>
+      <li>Wij gebruiken <strong>geen</strong> advertentienetwerk of marketinganalyse van derden.</li>
+    </ul>
+
+    <h2>3. Delen van gegevens</h2>
+    <p>Wij delen gegevens uitsluitend met infrastructuuraanbieders die nodig zijn om de dienst te laten functioneren, die als verwerkers namens ons optreden:</p>
+    <ul>
+      <li><strong>Server-/databasehosting</strong> (spelserver en database).</li>
+      <li><strong>Content-/beveiligingsnetwerk</strong> (DDoS-bescherming, contentdistributie).</li>
+      <li><strong>Apple / Google</strong> — verwerking en validatie van in-app-aankopen.</li>
+    </ul>
+    <p>Deze aanbieders verwerken gegevens uitsluitend voor ons en volgens onze instructies. Wij <strong>verkopen of delen</strong> gegevens niet voor reclame-/trackingdoeleinden. Wij kunnen gegevens aan autoriteiten verstrekken wanneer dit wettelijk verplicht is.</p>
+
+    <h2>4. Internationale doorgifte</h2>
+    <p>Onze servers worden gehost in de regio <strong>Europese Unie (EU)</strong>. Wanneer gegevens buiten de EU/UK worden doorgegeven, gelden passende waarborgen (bijv. standaardcontractbepalingen).</p>
+
+    <h2>5. Bewaring</h2>
+    <p>Uw account- en spelgegevens worden bewaard zolang uw account actief is. Wanneer u uw account verwijdert, worden uw persoonsgegevens binnen een redelijke termijn verwijderd of geanonimiseerd, behoudens wettelijke bewaarverplichtingen (bijv. aankoop-/factuurgegevens).</p>
+
+    <h2>6. Uw rechten</h2>
+    <p>Op grond van de GDPR (EU/UK) en de toepasselijke wetgeving heeft u het recht op <strong>inzage, rectificatie, wissing, beperking van en bezwaar tegen</strong> de verwerking van uw gegevens. Voor verzoeken en het <strong>verwijderen van uw account</strong> kunt u mailen naar <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; wij reageren binnen de wettelijk vereiste termijn.</p>
+
+    <h2>7. Privacy van kinderen</h2>
+    <p>De App is bestemd voor gebruikers van <strong>18+</strong> en is niet gericht op personen onder die leeftijd. Wij verzamelen niet bewust gegevens van zulke gebruikers; als wij hiervan op de hoogte raken, verwijderen wij de gegevens.</p>
+
+    <h2>8. Beveiliging</h2>
+    <p>Alle communicatie is versleuteld met <strong>HTTPS</strong>; wachtwoorden worden opgeslagen met <strong>bcrypt</strong>; sessies maken gebruik van kortlevende <strong>JWT</strong>'s + vernieuwingstokens. Geen enkel systeem is echter 100% veilig.</p>
+
+    <h2>9. Wijzigingen</h2>
+    <p>Wij kunnen dit beleid van tijd tot tijd bijwerken. Wij kondigen belangrijke wijzigingen aan in de App of op deze pagina; de bovenstaande ingangsdatum wordt dan bijgewerkt.</p>
+
+    <h2>10. Contact</h2>
+    <p>Vragen: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Turkije</strong>.</p>
+  
+    <h2>11. Verwijdering van uw account</h2>
+    <p>Om uw account en alle bijbehorende gegevens te verwijderen, stuurt u een e-mail naar <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> met als onderwerp <strong>"Verzoek tot accountverwijdering"</strong> en vermeldt u daarin uw geregistreerde e-mailadres.</p>
+    <p><strong>Stappen:</strong></p>
+    <ol>
+      <li>Stuur een e-mail naar mericaltinors1983@gmail.com</li>
+      <li>Onderwerp: "Verzoek tot accountverwijdering" — vermeld het e-mailadres van uw account.</li>
+      <li>Uw verzoek wordt binnen 30 dagen verwerkt.</li>
+    </ol>
+    <p><strong>Verwijderde gegevens:</strong> Accountgegevens, spelvoortgang, personagegegevens, chatgeschiedenis. <strong>Bewaarde gegevens:</strong> Aankoop-/factuurgegevens worden, zoals wettelijk vereist, gedurende 10 jaar bewaard.</p>
+  </section>
+
+  <!-- ================ العربية ================ -->
+  <section id="ar" class="lang">
+    <h2>سياسة الخصوصية</h2>
+    <p class="mut">تاريخ السريان: <strong>17.06.2026</strong> · آخر تحديث: <strong>17.06.2026</strong></p>
+    <p>توضح سياسة الخصوصية هذه كيفية قيام لعبة الهاتف المحمول <strong>LaFamilia</strong> ("التطبيق") بجمع بياناتك الشخصية واستخدامها وحمايتها. المتحكم في البيانات: <strong>Meriç Altınors</strong>، للتواصل: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>إن التطبيق <strong>لا يعرض أي إعلانات، ولا يستخدم أي أدوات تحليل أو تتبّع تابعة لطرف ثالث (SDKs)</strong>، ولا يبيع بياناتك أو يشاركها لأغراض الإعلان أو التتبّع.</p>
+
+    <h2>1. البيانات التي نجمعها</h2>
+    <table>
+      <tr><th>البيانات</th><th>الغرض</th><th>الأساس القانوني (GDPR)</th></tr>
+      <tr><td>عنوان البريد الإلكتروني وكلمة المرور (تُجزّأ كلمة المرور <strong>باستخدام bcrypt</strong>، ولا تُخزَّن أبدًا كنص عادي)</td><td>إنشاء الحساب، وتسجيل الدخول، واستعادة الحساب، وفتح ميزات العائلة/الميزات الاجتماعية</td><td>تنفيذ عقد</td></tr>
+      <tr><td>الاسم المستعار (nickname) وتقدّم اللعبة (المال، الرتبة، الأغراض، العائلة، الإحصاءات، إلخ)</td><td>تشغيل اللعبة، وحفظ تقدّمك، ولوحات المتصدّرين</td><td>تنفيذ عقد</td></tr>
+      <tr><td>مُعرّف الجهاز (مُعرّف مجهول الهوية يولّده التطبيق)</td><td>تسجيل دخول مجهول الهوية قائم على الجهاز، وربط حسابك بالجهاز</td><td>تنفيذ عقد</td></tr>
+      <tr><td>عنوان IP والبيانات التقنية الأساسية للاتصال</td><td>الأمن، ومنع إساءة الاستخدام/الروبوتات، وتحديد معدّل الطلبات (rate limiting)، والكشف عن الغش</td><td>المصلحة المشروعة</td></tr>
+      <tr><td>سجلّات الشراء (أي حزمة، الوقت، حالة التحقّق)</td><td>التحقّق من عمليات الشراء داخل التطبيق وقيدها لحسابك</td><td>تنفيذ عقد</td></tr>
+      <tr><td>(في حال التفعيل) سجلّات تشخيص الأعطال والأخطاء</td><td>استقرار التطبيق وإصلاح الأخطاء</td><td>المصلحة المشروعة</td></tr>
+    </table>
+    <p class="mut"><strong>إن بيانات الدفع/البطاقة الخاصة بك لا تصل إلينا مطلقًا.</strong> تُعالَج عمليات الشراء داخل التطبيق عبر Apple App Store / Google Play؛ ونحن نتلقّى فقط سجلًّا يؤكّد أن عملية الشراء قد تمّت.</p>
+
+    <h2>2. البيانات التي لا نجمعها</h2>
+    <ul>
+      <li><strong>لا</strong> نجمع الموقع (GPS)، أو جهات الاتصال، أو الصور، أو الوصول إلى الكاميرا/الميكروفون.</li>
+      <li><strong>لا</strong> نجمع مُعرّفات الإعلان (IDFA/AAID) و<strong>لا نتتبّعك</strong> عبر التطبيقات أو الأجهزة.</li>
+      <li><strong>لا</strong> نستخدم أي شبكة إعلانات تابعة لطرف ثالث أو تحليلات تسويقية.</li>
+    </ul>
+
+    <h2>3. مشاركة البيانات</h2>
+    <p>نشارك البيانات فقط مع مزوّدي البنية التحتية اللازمين لتشغيل الخدمة، الذين يتصرّفون بصفتهم معالِجين نيابةً عنا:</p>
+    <ul>
+      <li><strong>استضافة الخادم/قاعدة البيانات</strong> (خادم اللعبة وقاعدة البيانات).</li>
+      <li><strong>شبكة المحتوى/الأمن</strong> (الحماية من هجمات DDoS، وتوزيع المحتوى).</li>
+      <li><strong>Apple / Google</strong> — معالجة عمليات الشراء داخل التطبيق والتحقّق منها.</li>
+    </ul>
+    <p>يعالج هؤلاء المزوّدون البيانات لصالحنا فقط ووفقًا لتعليماتنا. <strong>لا نبيع البيانات أو نشاركها</strong> لأغراض الإعلان/التتبّع. وقد نفصح عن البيانات للسلطات حيثما يقتضي القانون ذلك.</p>
+
+    <h2>4. عمليات النقل الدولية</h2>
+    <p>تُستضاف خوادمنا في منطقة <strong>الاتحاد الأوروبي (EU)</strong>. وحيثما تُنقَل البيانات خارج الـ EU/UK، تُطبَّق الضمانات المناسبة (مثل الشروط التعاقدية القياسية).</p>
+
+    <h2>5. مدة الاحتفاظ</h2>
+    <p>يُحتفَظ ببيانات حسابك ولعبتك طالما ظلّ حسابك نشطًا. وعند حذفك لحسابك، تُحذف بياناتك الشخصية أو تُجعَل مجهولة الهوية خلال مدة معقولة، مع مراعاة الالتزامات القانونية بالاحتفاظ (مثل سجلّات الشراء/الفوترة).</p>
+
+    <h2>6. حقوقك</h2>
+    <p>بموجب الـ GDPR (EU/UK) والقوانين السارية، يحقّ لك <strong>الوصول إلى بياناتك وتصحيحها ومحوها وتقييد معالجتها والاعتراض عليها</strong>. للطلبات و<strong>حذف الحساب</strong>، راسلنا عبر البريد الإلكتروني <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>؛ وسنستجيب خلال المدة المطلوبة قانونًا.</p>
+
+    <h2>7. خصوصية الأطفال</h2>
+    <p>إن التطبيق مُخصَّص للمستخدمين البالغين <strong>+18</strong> عامًا وليس موجّهًا لأي شخص دون هذه السن. نحن لا نجمع عن علم بيانات من هؤلاء المستخدمين؛ وإذا علمنا بذلك، نحذف البيانات.</p>
+
+    <h2>8. الأمن</h2>
+    <p>تُشفَّر جميع الاتصالات باستخدام <strong>HTTPS</strong>؛ وتُخزَّن كلمات المرور باستخدام <strong>bcrypt</strong>؛ وتُدار الجلسات عبر <strong>JWT</strong> قصيرة الأمد + رموز التجديد. ومع ذلك، لا يوجد نظام آمن بنسبة 100%.</p>
+
+    <h2>9. التغييرات</h2>
+    <p>قد نحدّث هذه السياسة من وقت لآخر. وسنعلن عن التغييرات الجوهرية داخل التطبيق أو على هذه الصفحة؛ وسيُحدَّث تاريخ السريان أعلاه.</p>
+
+    <h2>10. التواصل</h2>
+    <p>للأسئلة: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>، <strong>تركيا</strong>.</p>
+  
+    <h2>11. حذف الحساب</h2>
+    <p>لحذف حسابك وجميع البيانات المرتبطة به، أرسل بريدًا إلكترونيًا إلى <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> بموضوع <strong>"طلب حذف الحساب"</strong> مع ذكر عنوان بريدك الإلكتروني المسجَّل.</p>
+    <p><strong>الخطوات:</strong></p>
+    <ol>
+      <li>أرسل بريدًا إلكترونيًا إلى mericaltinors1983@gmail.com</li>
+      <li>الموضوع: "طلب حذف الحساب" — مع ذكر البريد الإلكتروني لحسابك.</li>
+      <li>سيُعالَج طلبك خلال 30 يومًا.</li>
+    </ol>
+    <p><strong>البيانات التي تُحذف:</strong> معلومات الحساب، وتقدّم اللعبة، وبيانات شخصيتك في اللعبة، وسجلّ المحادثات. <strong>البيانات التي يُحتفَظ بها:</strong> يُحتفَظ بسجلّات الشراء/الفوترة لمدة 10 سنوات وفقًا لما يقتضيه القانون.</p>
+  </section>
+
+  <!-- ================ ESPAÑOL ================ -->
+  <section id="es" class="lang">
+
+    <h2>Política de Privacidad</h2>
+    <p class="mut">Fecha de entrada en vigor: <strong>17.06.2026</strong> · Última actualización: <strong>17.06.2026</strong></p>
+    <p>Esta Política de Privacidad explica cómo el juego móvil <strong>LaFamilia</strong> (la «Aplicación») recopila, utiliza y protege sus datos personales. Responsable del tratamiento: <strong>Meriç Altınors</strong>, contacto: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>La Aplicación <strong>no muestra anuncios, no utiliza analíticas ni SDK de seguimiento (tracking) de terceros</strong>, y no vende ni comparte sus datos con fines publicitarios o de seguimiento.</p>
+
+    <h2>1. Datos que Recopilamos</h2>
+    <table>
+      <tr><th>Datos</th><th>Finalidad</th><th>Base jurídica (GDPR)</th></tr>
+      <tr><td>Dirección de correo electrónico y contraseña (la contraseña se <strong>cifra mediante hash con bcrypt</strong>, nunca se almacena en texto plano)</td><td>Creación de cuenta, inicio de sesión, recuperación de cuenta, desbloqueo de funciones de familia/sociales</td><td>Ejecución de un contrato</td></tr>
+      <tr><td>Apodo (nick) y progreso del juego (dinero, rango, objetos, familia, estadísticas, etc.)</td><td>Hacer funcionar el juego, guardar su progreso, clasificaciones</td><td>Ejecución de un contrato</td></tr>
+      <tr><td>Identificador del dispositivo (un ID anónimo generado por la Aplicación)</td><td>Inicio de sesión anónimo basado en el dispositivo, vinculación de su cuenta al dispositivo</td><td>Ejecución de un contrato</td></tr>
+      <tr><td>Dirección IP y datos técnicos básicos de conexión</td><td>Seguridad, prevención de abusos/bots, limitación de la tasa de solicitudes (rate limiting), detección de trampas</td><td>Interés legítimo</td></tr>
+      <tr><td>Registros de compra (qué paquete, hora, estado de validación)</td><td>Validar y acreditar las compras dentro de la aplicación en su cuenta</td><td>Ejecución de un contrato</td></tr>
+      <tr><td>(Si está habilitado) registros de diagnóstico de fallos y errores</td><td>Estabilidad de la Aplicación y corrección de errores</td><td>Interés legítimo</td></tr>
+    </table>
+    <p class="mut"><strong>Sus datos de pago/tarjeta nunca llegan a nosotros.</strong> Las compras dentro de la aplicación son procesadas por Apple App Store / Google Play; nosotros solo recibimos un registro que confirma que se ha realizado una compra.</p>
+
+    <h2>2. Datos que NO Recopilamos</h2>
+    <ul>
+      <li><strong>No</strong> recopilamos la ubicación (GPS), los contactos, las fotos ni el acceso a la cámara/micrófono.</li>
+      <li><strong>No</strong> recopilamos identificadores publicitarios (IDFA/AAID) y <strong>no le rastreamos</strong> a través de aplicaciones o dispositivos.</li>
+      <li><strong>No</strong> utilizamos ninguna red publicitaria ni analítica de marketing de terceros.</li>
+    </ul>
+
+    <h2>3. Comunicación de Datos</h2>
+    <p>Compartimos datos únicamente con los proveedores de infraestructura necesarios para operar el servicio, que actúan como encargados del tratamiento por cuenta nuestra:</p>
+    <ul>
+      <li><strong>Alojamiento de servidor/base de datos</strong> (servidor del juego y base de datos).</li>
+      <li><strong>Red de contenido/seguridad</strong> (protección contra DDoS, distribución de contenido).</li>
+      <li><strong>Apple / Google</strong> — procesamiento y validación de compras dentro de la aplicación.</li>
+    </ul>
+    <p>Estos proveedores tratan los datos únicamente para nosotros y conforme a nuestras instrucciones. <strong>No vendemos ni compartimos</strong> datos con fines publicitarios/de seguimiento. Podremos revelar datos a las autoridades cuando así lo exija la ley.</p>
+
+    <h2>4. Transferencias Internacionales</h2>
+    <p>Nuestros servidores están alojados en la región de la <strong>Unión Europea (EU)</strong>. Cuando los datos se transfieren fuera de la EU/UK, se aplican las garantías adecuadas (por ejemplo, cláusulas contractuales tipo).</p>
+
+    <h2>5. Conservación</h2>
+    <p>Sus datos de cuenta y de juego se conservan mientras su cuenta esté activa. Cuando elimina su cuenta, sus datos personales se eliminan o anonimizan en un plazo razonable, sin perjuicio de las obligaciones legales de conservación (por ejemplo, registros de compra/facturación).</p>
+
+    <h2>6. Sus Derechos</h2>
+    <p>En virtud del GDPR (EU/UK) y de la legislación aplicable, usted tiene derecho a <strong>acceder, rectificar, suprimir, limitar el tratamiento y oponerse al mismo</strong> respecto de sus datos. Para solicitudes y la <strong>eliminación de su cuenta</strong>, escriba a <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; responderemos dentro del plazo legalmente exigido.</p>
+
+    <h2>7. Privacidad de los Menores</h2>
+    <p>La Aplicación está destinada a usuarios de <strong>18 años o más</strong> y no se dirige a ninguna persona por debajo de esa edad. No recopilamos a sabiendas datos de tales usuarios; si tenemos conocimiento de ello, eliminamos los datos.</p>
+
+    <h2>8. Seguridad</h2>
+    <p>Todas las comunicaciones se cifran con <strong>HTTPS</strong>; las contraseñas se almacenan con <strong>bcrypt</strong>; las sesiones utilizan <strong>JWT</strong> de corta duración + tokens de renovación. No obstante, ningún sistema es 100% seguro.</p>
+
+    <h2>9. Cambios</h2>
+    <p>Podremos actualizar esta política de vez en cuando. Anunciaremos los cambios significativos dentro de la aplicación o en esta página; la fecha de entrada en vigor indicada arriba se actualizará.</p>
+
+    <h2>10. Contacto</h2>
+    <p>Preguntas: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Turquía</strong>.</p>
+  
+    <h2>11. Eliminación de la Cuenta</h2>
+    <p>Para eliminar su cuenta y todos los datos asociados, envíe un correo electrónico a <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> con el asunto <strong>«Solicitud de Eliminación de Cuenta»</strong> e incluya su dirección de correo electrónico registrada.</p>
+    <p><strong>Pasos:</strong></p>
+    <ol>
+      <li>Envíe un correo electrónico a mericaltinors1983@gmail.com</li>
+      <li>Asunto: «Solicitud de Eliminación de Cuenta» — incluya el correo electrónico de su cuenta.</li>
+      <li>Su solicitud se procesará en un plazo de 30 días.</li>
+    </ol>
+    <p><strong>Datos eliminados:</strong> información de la cuenta, progreso del juego, datos del personaje, historial de chat. <strong>Datos conservados:</strong> los registros de compra/facturación se conservan durante 10 años conforme a lo exigido por la ley.</p>
+  </section>
+
+  <!-- ================ DEUTSCH ================ -->
+  <section id="de" class="lang">
+    <h2>Datenschutzerklärung</h2>
+    <p class="mut">Datum des Inkrafttretens: <strong>17.06.2026</strong> · Zuletzt aktualisiert: <strong>17.06.2026</strong></p>
+    <p>Diese Datenschutzerklärung erläutert, wie das Mobilspiel <strong>LaFamilia</strong> (die „App") Ihre personenbezogenen Daten erhebt, verwendet und schützt. Verantwortlicher: <strong>Meriç Altınors</strong>, Kontakt: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>Die App <strong>zeigt keine Werbung an, verwendet keine Analyse- oder Tracking-SDKs von Drittanbietern</strong> und verkauft oder teilt Ihre Daten nicht zu Werbe- oder Tracking-Zwecken.</p>
+
+    <h2>1. Daten, die wir erheben</h2>
+    <table>
+      <tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage (GDPR)</th></tr>
+      <tr><td>E‑Mail-Adresse und Passwort (das Passwort wird <strong>mit bcrypt gehasht</strong> und niemals im Klartext gespeichert)</td><td>Kontoerstellung, Anmeldung, Kontowiederherstellung, Freischaltung von Familien-/Sozialfunktionen</td><td>Erfüllung eines Vertrags</td></tr>
+      <tr><td>Spitzname (Nick) und Spielfortschritt (Geld, Rang, Gegenstände, Familie, Statistiken usw.)</td><td>Betrieb des Spiels, Speicherung Ihres Fortschritts, Bestenlisten</td><td>Erfüllung eines Vertrags</td></tr>
+      <tr><td>Gerätekennung (eine von der App generierte anonyme ID)</td><td>Gerätebasierte anonyme Anmeldung, Verknüpfung Ihres Kontos mit dem Gerät</td><td>Erfüllung eines Vertrags</td></tr>
+      <tr><td>IP-Adresse und grundlegende technische Verbindungsdaten</td><td>Sicherheit, Verhinderung von Missbrauch/Bots, Ratenbegrenzung (Rate Limiting), Cheat-Erkennung</td><td>Berechtigtes Interesse</td></tr>
+      <tr><td>Kaufdaten (welches Paket, Zeitpunkt, Validierungsstatus)</td><td>Validierung und Gutschrift von In-App-Käufen auf Ihrem Konto</td><td>Erfüllung eines Vertrags</td></tr>
+      <tr><td>(Falls aktiviert) Diagnoseprotokolle zu Abstürzen und Fehlern</td><td>Stabilität der App und Fehlerbehebung</td><td>Berechtigtes Interesse</td></tr>
+    </table>
+    <p class="mut"><strong>Ihre Zahlungs-/Kartendaten erreichen uns niemals.</strong> In-App-Käufe werden über den Apple App Store / Google Play abgewickelt; wir erhalten lediglich einen Datensatz, der bestätigt, dass ein Kauf stattgefunden hat.</p>
+
+    <h2>2. Daten, die wir NICHT erheben</h2>
+    <ul>
+      <li>Wir erheben <strong>keine</strong> Standortdaten (GPS), Kontakte, Fotos und greifen nicht auf Kamera/Mikrofon zu.</li>
+      <li>Wir erheben <strong>keine</strong> Werbekennungen (IDFA/AAID) und <strong>verfolgen Sie nicht</strong> über Apps oder Geräte hinweg.</li>
+      <li>Wir verwenden <strong>kein</strong> Werbenetzwerk und keine Marketing-Analyse von Drittanbietern.</li>
+    </ul>
+
+    <h2>3. Weitergabe von Daten</h2>
+    <p>Wir geben Daten nur an Infrastrukturanbieter weiter, die zum Betrieb des Dienstes erforderlich sind und als Auftragsverarbeiter in unserem Auftrag handeln:</p>
+    <ul>
+      <li><strong>Server-/Datenbank-Hosting</strong> (Spielserver und Datenbank).</li>
+      <li><strong>Content-/Sicherheitsnetzwerk</strong> (DDoS-Schutz, Auslieferung von Inhalten).</li>
+      <li><strong>Apple / Google</strong> — Abwicklung und Validierung von In-App-Käufen.</li>
+    </ul>
+    <p>Diese Anbieter verarbeiten Daten ausschließlich für uns und nach unseren Weisungen. Wir <strong>verkaufen oder teilen</strong> Daten nicht zu Werbe-/Tracking-Zwecken. Wir können Daten gegenüber Behörden offenlegen, sofern dies gesetzlich vorgeschrieben ist.</p>
+
+    <h2>4. Internationale Übermittlungen</h2>
+    <p>Unsere Server werden in der Region <strong>Europäische Union (EU)</strong> gehostet. Soweit Daten außerhalb der EU/UK übermittelt werden, gelten geeignete Garantien (z. B. Standardvertragsklauseln).</p>
+
+    <h2>5. Aufbewahrung</h2>
+    <p>Ihre Konto- und Spieldaten werden aufbewahrt, solange Ihr Konto aktiv ist. Wenn Sie Ihr Konto löschen, werden Ihre personenbezogenen Daten innerhalb eines angemessenen Zeitraums gelöscht oder anonymisiert, vorbehaltlich gesetzlicher Aufbewahrungspflichten (z. B. Kauf-/Rechnungsdaten).</p>
+
+    <h2>6. Ihre Rechte</h2>
+    <p>Nach der GDPR (EU/UK) und den geltenden Gesetzen haben Sie das Recht auf <strong>Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch</strong> bezüglich der Verarbeitung Ihrer Daten. Für Anfragen und die <strong>Löschung Ihres Kontos</strong> schreiben Sie an <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; wir antworten innerhalb der gesetzlich vorgeschriebenen Frist.</p>
+
+    <h2>7. Datenschutz von Kindern</h2>
+    <p>Die App ist für Nutzer ab <strong>18+</strong> Jahren bestimmt und richtet sich nicht an Personen unter diesem Alter. Wir erheben nicht wissentlich Daten von solchen Nutzern; falls wir hiervon Kenntnis erlangen, löschen wir die Daten.</p>
+
+    <h2>8. Sicherheit</h2>
+    <p>Die gesamte Kommunikation wird mit <strong>HTTPS</strong> verschlüsselt; Passwörter werden mit <strong>bcrypt</strong> gespeichert; Sitzungen nutzen kurzlebige <strong>JWT</strong> + Erneuerungstoken. Dennoch ist kein System zu 100% sicher.</p>
+
+    <h2>9. Änderungen</h2>
+    <p>Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Wesentliche Änderungen kündigen wir in der App oder auf dieser Seite an; das oben genannte Datum des Inkrafttretens wird entsprechend aktualisiert.</p>
+
+    <h2>10. Kontakt</h2>
+    <p>Fragen: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Türkei</strong>.</p>
+  
+    <h2>11. Kontolöschung</h2>
+    <p>Um Ihr Konto und alle damit verbundenen Daten zu löschen, senden Sie eine E-Mail an <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> mit dem Betreff <strong>„Antrag auf Kontolöschung“</strong> und geben Sie Ihre registrierte E-Mail-Adresse an.</p>
+    <p><strong>Schritte:</strong></p>
+    <ol>
+      <li>Senden Sie eine E-Mail an mericaltinors1983@gmail.com.</li>
+      <li>Betreff: „Antrag auf Kontolöschung“ — geben Sie die E-Mail-Adresse Ihres Kontos an.</li>
+      <li>Ihr Antrag wird innerhalb von 30 Tagen bearbeitet.</li>
+    </ol>
+    <p><strong>Gelöschte Daten:</strong> Kontoinformationen, Spielfortschritt, Charakterdaten, Chat-Verlauf. <strong>Aufbewahrte Daten:</strong> Kauf-/Rechnungsdaten werden, wie gesetzlich vorgeschrieben, 10 Jahre lang aufbewahrt.</p>
+  </section>
+
+  <!-- ================ ITALIANO ================ -->
+  <section id="it" class="lang">
+    <h2>Informativa sulla Privacy</h2>
+    <p class="mut">Data di efficacia: <strong>17.06.2026</strong> · Ultimo aggiornamento: <strong>17.06.2026</strong></p>
+    <p>La presente Informativa sulla Privacy spiega come il gioco mobile <strong>LaFamilia</strong> (l'"App") raccoglie, utilizza e protegge i tuoi dati personali. Titolare del trattamento: <strong>Meriç Altınors</strong>, contatto: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>L'App <strong>non mostra pubblicità, non utilizza analitiche o SDK di tracciamento di terze parti</strong> e non vende né condivide i tuoi dati a fini pubblicitari o di tracciamento.</p>
+
+    <h2>1. Dati che Raccogliamo</h2>
+    <table>
+      <tr><th>Dati</th><th>Finalità</th><th>Base giuridica (GDPR)</th></tr>
+      <tr><td>Indirizzo email e password (la password è <strong>sottoposta ad hashing con bcrypt</strong>, mai memorizzata in chiaro)</td><td>Creazione dell'account, accesso, recupero dell'account, sblocco delle funzioni famiglia/sociali</td><td>Esecuzione di un contratto</td></tr>
+      <tr><td>Nickname e progressi di gioco (denaro, grado, oggetti, famiglia, statistiche, ecc.)</td><td>Esecuzione del gioco, salvataggio dei tuoi progressi, classifiche</td><td>Esecuzione di un contratto</td></tr>
+      <tr><td>Identificatore del dispositivo (un ID anonimo generato dall'App)</td><td>Accesso anonimo basato sul dispositivo, collegamento del tuo account al dispositivo</td><td>Esecuzione di un contratto</td></tr>
+      <tr><td>Indirizzo IP e dati tecnici di base sulla connessione</td><td>Sicurezza, prevenzione di abusi/bot, limitazione del traffico (rate limiting), rilevamento dei cheat</td><td>Legittimo interesse</td></tr>
+      <tr><td>Registri degli acquisti (quale pacchetto, ora, stato di convalida)</td><td>Convalida e accredito degli acquisti in-app sul tuo account</td><td>Esecuzione di un contratto</td></tr>
+      <tr><td>(Se abilitati) registri diagnostici di crash ed errori</td><td>Stabilità dell'App e correzione degli errori</td><td>Legittimo interesse</td></tr>
+    </table>
+    <p class="mut"><strong>I tuoi dati di pagamento/carta non ci pervengono mai.</strong> Gli acquisti in-app sono elaborati da Apple App Store / Google Play; noi riceviamo soltanto una registrazione che conferma l'avvenuto acquisto.</p>
+
+    <h2>2. Dati che NON Raccogliamo</h2>
+    <ul>
+      <li><strong>Non</strong> raccogliamo la posizione (GPS), i contatti, le foto né l'accesso a fotocamera/microfono.</li>
+      <li><strong>Non</strong> raccogliamo identificatori pubblicitari (IDFA/AAID) e <strong>non ti tracciamo</strong> tra app o dispositivi.</li>
+      <li><strong>Non</strong> utilizziamo alcuna rete pubblicitaria di terze parti né analitiche di marketing.</li>
+    </ul>
+
+    <h2>3. Condivisione dei Dati</h2>
+    <p>Condividiamo i dati solo con i fornitori di infrastruttura necessari per il funzionamento del servizio, che agiscono in qualità di responsabili del trattamento per nostro conto:</p>
+    <ul>
+      <li><strong>Hosting di server/database</strong> (server di gioco e database).</li>
+      <li><strong>Rete di contenuti/sicurezza</strong> (protezione DDoS, distribuzione dei contenuti).</li>
+      <li><strong>Apple / Google</strong> — elaborazione e convalida degli acquisti in-app.</li>
+    </ul>
+    <p>Questi fornitori trattano i dati esclusivamente per noi e secondo le nostre istruzioni. <strong>Non vendiamo né condividiamo</strong> dati a fini pubblicitari/di tracciamento. Potremmo divulgare i dati alle autorità ove richiesto dalla legge.</p>
+
+    <h2>4. Trasferimenti Internazionali</h2>
+    <p>I nostri server sono ospitati nella regione dell'<strong>Unione Europea (EU)</strong>. Qualora i dati vengano trasferiti al di fuori dell'EU/UK, si applicano garanzie adeguate (es. clausole contrattuali standard).</p>
+
+    <h2>5. Conservazione</h2>
+    <p>I dati del tuo account e di gioco sono conservati finché il tuo account è attivo. Quando elimini il tuo account, i tuoi dati personali vengono cancellati o anonimizzati entro un periodo ragionevole, fatti salvi gli obblighi legali di conservazione (es. registri di acquisto/fatturazione).</p>
+
+    <h2>6. I Tuoi Diritti</h2>
+    <p>Ai sensi del GDPR (EU/UK) e delle leggi applicabili, hai il diritto di <strong>accedere ai tuoi dati, rettificarli, cancellarli, limitarne e opporti</strong> al loro trattamento. Per richieste e per l'<strong>eliminazione dell'account</strong>, scrivi a <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; risponderemo entro i termini previsti dalla legge.</p>
+
+    <h2>7. Privacy dei Minori</h2>
+    <p>L'App è destinata a utenti di età pari o superiore a <strong>18 anni</strong> e non è rivolta a persone al di sotto di tale età. Non raccogliamo consapevolmente dati da tali utenti; qualora ne venissimo a conoscenza, cancelliamo i dati.</p>
+
+    <h2>8. Sicurezza</h2>
+    <p>Tutte le comunicazioni sono cifrate con <strong>HTTPS</strong>; le password sono memorizzate con <strong>bcrypt</strong>; le sessioni utilizzano <strong>JWT</strong> di breve durata + token di aggiornamento. Tuttavia, nessun sistema è sicuro al 100%.</p>
+
+    <h2>9. Modifiche</h2>
+    <p>Potremmo aggiornare la presente informativa di tanto in tanto. Annunceremo le modifiche significative all'interno dell'App o su questa pagina; la data di efficacia indicata sopra verrà aggiornata.</p>
+
+    <h2>10. Contatti</h2>
+    <p>Domande: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Turchia</strong>.</p>
+  
+    <h2>11. Eliminazione dell'Account</h2>
+    <p>Per eliminare il tuo account e tutti i dati associati, invia un'email a <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> con oggetto <strong>"Richiesta di eliminazione dell'account"</strong> e includi il tuo indirizzo email registrato.</p>
+    <p><strong>Passaggi:</strong></p>
+    <ol>
+      <li>Invia un'email a mericaltinors1983@gmail.com</li>
+      <li>Oggetto: "Richiesta di eliminazione dell'account" — includi l'email del tuo account.</li>
+      <li>La tua richiesta sarà elaborata entro 30 giorni.</li>
+    </ol>
+    <p><strong>Dati eliminati:</strong> informazioni dell'account, progressi di gioco, dati del personaggio, cronologia delle chat. <strong>Dati conservati:</strong> i registri di acquisto/fatturazione sono conservati per 10 anni come previsto dalla legge.</p>
+  </section>
+
+  <!-- ================ FRANÇAIS ================ -->
+  <section id="fr" class="lang">
+    <h2>Politique de confidentialité</h2>
+    <p class="mut">Date d'entrée en vigueur : <strong>17.06.2026</strong> · Dernière mise à jour : <strong>17.06.2026</strong></p>
+    <p>La présente Politique de confidentialité explique comment le jeu mobile <strong>LaFamilia</strong> (l'« Application ») collecte, utilise et protège vos données personnelles. Responsable du traitement : <strong>Meriç Altınors</strong>, contact : <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>L'Application <strong>n'affiche aucune publicité, n'utilise aucun SDK tiers d'analyse ou de suivi (tracking)</strong>, et ne vend ni ne partage vos données à des fins publicitaires ou de suivi.</p>
+
+    <h2>1. Données que nous collectons</h2>
+    <table>
+      <tr><th>Données</th><th>Finalité</th><th>Base légale (GDPR)</th></tr>
+      <tr><td>Adresse e-mail et mot de passe (le mot de passe est <strong>haché avec bcrypt</strong>, jamais stocké en clair)</td><td>Création de compte, connexion, récupération de compte, déverrouillage des fonctionnalités familiales/sociales</td><td>Exécution d'un contrat</td></tr>
+      <tr><td>Pseudonyme et progression de jeu (argent, rang, objets, famille, statistiques, etc.)</td><td>Faire fonctionner le jeu, sauvegarder votre progression, classements</td><td>Exécution d'un contrat</td></tr>
+      <tr><td>Identifiant d'appareil (un identifiant anonyme généré par l'Application)</td><td>Connexion anonyme basée sur l'appareil, association de votre compte à l'appareil</td><td>Exécution d'un contrat</td></tr>
+      <tr><td>Adresse IP et données techniques de connexion de base</td><td>Sécurité, prévention des abus/des bots, limitation du débit (rate limiting), détection de la triche</td><td>Intérêt légitime</td></tr>
+      <tr><td>Enregistrements d'achat (quel pack, heure, statut de validation)</td><td>Valider les achats intégrés et les créditer à votre compte</td><td>Exécution d'un contrat</td></tr>
+      <tr><td>(Si activés) journaux de diagnostic des plantages et des erreurs</td><td>Stabilité de l'Application et correction des erreurs</td><td>Intérêt légitime</td></tr>
+    </table>
+    <p class="mut"><strong>Vos données de paiement/de carte ne nous parviennent jamais.</strong> Les achats intégrés sont traités par l'Apple App Store / Google Play ; nous recevons uniquement un enregistrement confirmant qu'un achat a eu lieu.</p>
+
+    <h2>2. Données que nous NE collectons PAS</h2>
+    <ul>
+      <li>Nous ne collectons <strong>pas</strong> votre localisation (GPS), vos contacts, vos photos, ni n'accédons à la caméra/au microphone.</li>
+      <li>Nous ne collectons <strong>pas</strong> d'identifiants publicitaires (IDFA/AAID) et nous ne vous <strong>suivons pas</strong> à travers les applications ou les appareils.</li>
+      <li>Nous n'utilisons <strong>aucun</strong> réseau publicitaire tiers ni analyse marketing.</li>
+    </ul>
+
+    <h2>3. Partage des données</h2>
+    <p>Nous ne partageons les données qu'avec les fournisseurs d'infrastructure nécessaires au fonctionnement du service, agissant en tant que sous-traitants pour notre compte :</p>
+    <ul>
+      <li><strong>Hébergement du serveur/de la base de données</strong> (serveur de jeu et base de données).</li>
+      <li><strong>Réseau de contenu/de sécurité</strong> (protection DDoS, distribution de contenu).</li>
+      <li><strong>Apple / Google</strong> — traitement et validation des achats intégrés.</li>
+    </ul>
+    <p>Ces fournisseurs traitent les données uniquement pour notre compte et selon nos instructions. Nous ne <strong>vendons ni ne partageons</strong> de données à des fins publicitaires/de suivi. Nous pouvons divulguer des données aux autorités lorsque la loi l'exige.</p>
+
+    <h2>4. Transferts internationaux</h2>
+    <p>Nos serveurs sont hébergés dans la région de l'<strong>Union européenne (EU)</strong>. Lorsque des données sont transférées en dehors de l'EU/UK, des garanties appropriées (par exemple, des clauses contractuelles types) s'appliquent.</p>
+
+    <h2>5. Conservation</h2>
+    <p>Vos données de compte et de jeu sont conservées tant que votre compte est actif. Lorsque vous supprimez votre compte, vos données personnelles sont supprimées ou anonymisées dans un délai raisonnable, sous réserve des obligations légales de conservation (par exemple, les enregistrements d'achat/de facturation).</p>
+
+    <h2>6. Vos droits</h2>
+    <p>En vertu du GDPR (EU/UK) et des lois applicables, vous disposez du droit d'<strong>accéder à vos données, de les rectifier, de les effacer, d'en limiter le traitement et de vous y opposer</strong>. Pour toute demande et pour la <strong>suppression de votre compte</strong>, écrivez à <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> ; nous répondrons dans le délai légalement requis.</p>
+
+    <h2>7. Confidentialité des enfants</h2>
+    <p>L'Application est destinée aux utilisateurs âgés de <strong>18 ans et plus</strong> et ne s'adresse à aucune personne en dessous de cet âge. Nous ne collectons pas sciemment de données auprès de tels utilisateurs ; si nous en avons connaissance, nous supprimons les données.</p>
+
+    <h2>8. Sécurité</h2>
+    <p>Toutes les communications sont chiffrées avec <strong>HTTPS</strong> ; les mots de passe sont stockés avec <strong>bcrypt</strong> ; les sessions utilisent des jetons <strong>JWT</strong> à courte durée de vie + des jetons de rafraîchissement. Aucun système n'est cependant sûr à 100 %.</p>
+
+    <h2>9. Modifications</h2>
+    <p>Nous pouvons mettre à jour la présente politique de temps à autre. Nous annoncerons les modifications importantes dans l'Application ou sur cette page ; la date d'entrée en vigueur ci-dessus sera mise à jour.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions : <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Turquie</strong>.</p>
+  
+    <h2>11. Suppression de votre compte</h2>
+    <p>Pour supprimer votre compte et toutes les données associées, envoyez un e-mail à <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> avec l'objet <strong>« Demande de suppression de compte »</strong> et indiquez votre adresse e-mail enregistrée.</p>
+    <p><strong>Étapes :</strong></p>
+    <ol>
+      <li>Envoyez un e-mail à mericaltinors1983@gmail.com</li>
+      <li>Objet : « Demande de suppression de compte » — indiquez l'adresse e-mail de votre compte.</li>
+      <li>Votre demande sera traitée dans un délai de 30 jours.</li>
+    </ol>
+    <p><strong>Données supprimées :</strong> informations de compte, progression de jeu, données du personnage, historique des conversations. <strong>Données conservées :</strong> les enregistrements d'achat/de facturation sont conservés pendant 10 ans, comme l'exige la loi.</p>
+  </section>
+
+
+  <!-- ================ РУССКИЙ ================ -->
+  <section id="ru" class="lang">
+    <h2>Политика конфиденциальности</h2>
+    <p class="mut">Дата вступления в силу: <strong>17.06.2026</strong> · Последнее обновление: <strong>17.06.2026</strong></p>
+    <p>Настоящая Политика конфиденциальности объясняет, как мобильная игра <strong>LaFamilia</strong> («Приложение») собирает, использует и защищает ваши персональные данные. Контролер данных: <strong>Meriç Altınors</strong>, контакт: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>.</p>
+    <p>Приложение <strong>не показывает рекламу, не использует сторонние SDK аналитики или отслеживания (tracking)</strong> и не продает и не передает ваши данные в целях рекламы или отслеживания.</p>
+
+    <h2>1. Данные, которые мы собираем</h2>
+    <table>
+      <tr><th>Данные</th><th>Цель</th><th>Правовое основание (GDPR)</th></tr>
+      <tr><td>Адрес электронной почты и пароль (пароль <strong>хешируется с помощью bcrypt</strong> и никогда не хранится в открытом виде)</td><td>Создание учетной записи, вход, восстановление учетной записи, разблокировка семейных/социальных функций</td><td>Исполнение договора</td></tr>
+      <tr><td>Псевдоним (ник) и игровой прогресс (деньги, ранг, предметы, семья, статистика и т. д.)</td><td>Работа игры, сохранение вашего прогресса, таблицы лидеров</td><td>Исполнение договора</td></tr>
+      <tr><td>Идентификатор устройства (анонимный идентификатор, генерируемый Приложением)</td><td>Анонимный вход на основе устройства, привязка вашей учетной записи к устройству</td><td>Исполнение договора</td></tr>
+      <tr><td>IP-адрес и базовые технические данные о подключении</td><td>Безопасность, предотвращение злоупотреблений/ботов, ограничение частоты запросов (rate limiting), обнаружение читерства</td><td>Законный интерес</td></tr>
+      <tr><td>Записи о покупках (какой пакет, время, статус проверки)</td><td>Проверка внутриигровых покупок и их зачисление на вашу учетную запись</td><td>Исполнение договора</td></tr>
+      <tr><td>(Если включено) журналы сбоев и диагностики ошибок</td><td>Стабильность Приложения и исправление ошибок</td><td>Законный интерес</td></tr>
+    </table>
+    <p class="mut"><strong>Ваши платежные данные / данные карты никогда не попадают к нам.</strong> Внутриигровые покупки обрабатываются Apple App Store / Google Play; мы получаем только запись, подтверждающую факт совершения покупки.</p>
+
+    <h2>2. Данные, которые мы НЕ собираем</h2>
+    <ul>
+      <li>Мы <strong>не</strong> собираем данные о местоположении (GPS), контакты, фотографии и не запрашиваем доступ к камере/микрофону.</li>
+      <li>Мы <strong>не</strong> собираем рекламные идентификаторы (IDFA/AAID) и <strong>не отслеживаем</strong> вас между приложениями или устройствами.</li>
+      <li>Мы <strong>не</strong> используем сторонние рекламные сети или маркетинговую аналитику.</li>
+    </ul>
+
+    <h2>3. Передача данных</h2>
+    <p>Мы передаем данные только поставщикам инфраструктуры, необходимым для работы сервиса, которые действуют как обработчики от нашего имени:</p>
+    <ul>
+      <li><strong>Хостинг сервера/базы данных</strong> (игровой сервер и база данных).</li>
+      <li><strong>Сеть контента/безопасности</strong> (защита от DDoS, доставка контента).</li>
+      <li><strong>Apple / Google</strong> — обработка и проверка внутриигровых покупок.</li>
+    </ul>
+    <p>Эти поставщики обрабатывают данные только для нас и по нашим инструкциям. Мы <strong>не продаем и не передаем</strong> данные в целях рекламы/отслеживания. Мы можем раскрывать данные органам власти, если этого требует закон.</p>
+
+    <h2>4. Международная передача данных</h2>
+    <p>Наши серверы размещены в регионе <strong>Европейского союза (ЕС)</strong>. Если данные передаются за пределы ЕС/Великобритании, применяются надлежащие гарантии (например, стандартные договорные положения).</p>
+
+    <h2>5. Срок хранения</h2>
+    <p>Данные вашей учетной записи и игровые данные хранятся, пока ваша учетная запись активна. Когда вы удаляете учетную запись, ваши персональные данные удаляются или анонимизируются в разумный срок с учетом законных обязательств по хранению (например, записей о покупках/счетах).</p>
+
+    <h2>6. Ваши права</h2>
+    <p>В соответствии с GDPR (ЕС/Великобритания) и применимым законодательством вы имеете право на <strong>доступ, исправление, удаление, ограничение обработки и возражение против обработки</strong> ваших данных. Для запросов и <strong>удаления учетной записи</strong> напишите на <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a>; мы ответим в установленный законом срок.</p>
+
+    <h2>7. Конфиденциальность детей</h2>
+    <p>Приложение предназначено для пользователей в возрасте <strong>18+</strong> и не адресовано лицам младше этого возраста. Мы сознательно не собираем данные таких пользователей; если нам станет об этом известно, мы удалим эти данные.</p>
+
+    <h2>8. Безопасность</h2>
+    <p>Вся связь шифруется по <strong>HTTPS</strong>; пароли хранятся с использованием <strong>bcrypt</strong>; сеансы используют краткосрочные <strong>JWT</strong> + токены обновления. Тем не менее ни одна система не является безопасной на 100%.</p>
+
+    <h2>9. Изменения</h2>
+    <p>Мы можем время от времени обновлять настоящую политику. О существенных изменениях мы сообщим в Приложении или на этой странице; указанная выше дата вступления в силу будет обновлена.</p>
+
+    <h2>10. Контакты</h2>
+    <p>Вопросы: <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> — <strong>Meriç Altınors</strong>, <strong>Турция</strong>.</p>
+
+    <h2>11. Удаление учетной записи</h2>
+    <p>Чтобы удалить вашу учетную запись и все связанные с ней данные, отправьте электронное письмо на <a href="mailto:mericaltinors1983@gmail.com">mericaltinors1983@gmail.com</a> с темой <strong>«Запрос на удаление учетной записи» (Account Deletion Request)</strong> и укажите зарегистрированный адрес электронной почты.</p>
+    <p><strong>Шаги:</strong></p>
+    <ol>
+      <li>Отправьте электронное письмо на mericaltinors1983@gmail.com</li>
+      <li>Тема: «Запрос на удаление учетной записи» (Account Deletion Request) — укажите адрес электронной почты вашей учетной записи.</li>
+      <li>Ваш запрос будет обработан в течение 30 дней.</li>
+    </ol>
+    <p><strong>Удаляемые данные:</strong> данные учетной записи, игровой прогресс, данные персонажа, история чата. <strong>Сохраняемые данные:</strong> записи о покупках/счетах хранятся 10 лет в соответствии с требованиями закона.</p>
+  </section>
+
+  <p class="mut" style="margin-top:36px; border-top:1px solid var(--line); padding-top:14px;">© <span id="yr"></span> LaFamilia / Meriç Altınors.</p>
+</div>
+<script>
+  var LANGS = ['tr','en','nl','ar','es','de','it','fr','ru'];
+  function setLang(l){
+    l = (l || '').toLowerCase();
+    if (LANGS.indexOf(l) < 0) l = 'en';            // diller arasi: bolumu olmayan dil -> en
+    LANGS.forEach(function(x){
+      var s = document.getElementById(x);     if (s) s.classList.toggle('show', x === l);
+      var b = document.getElementById('btn-' + x); if (b) b.classList.toggle('active', x === l);
+    });
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';   // Arapca -> RTL
+  }
+  (function(){
+    var h = (location.hash || '').replace('#','').toLowerCase();
+    if (h === 'delete') {
+      // Scroll to delete section
+      var el = document.getElementById('account-delete');
+      if (el) { setTimeout(function(){ el.scrollIntoView({behavior:'smooth'}); }, 300); }
+    } else if (h) {
+      setLang(h);
+    }
+  })();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
